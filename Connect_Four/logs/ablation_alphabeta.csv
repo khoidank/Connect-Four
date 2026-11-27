@@ -1,0 +1,8 @@
+Depth,Mode,Avg_Nodes_Expanded,Avg_Time_ms
+2,Pure Minimax,57.0,20.53
+2,Alpha-Beta,26.8,8.38
+3,Pure Minimax,400.0,145.4
+3,Alpha-Beta,133.6,45.41
+4,Pure Minimax,2767.4,1007.86
+4,Alpha-Beta,361.8,96.76
+5,Alpha-Beta,2015.4,587.51

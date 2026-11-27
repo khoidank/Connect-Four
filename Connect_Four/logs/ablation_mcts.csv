@@ -1,0 +1,9 @@
+Agent,Rollouts,Games,Wins,Draws,Score,Wilson_95_CI,Avg_Latency_ms
+Level 4 - MCTS (50 rollouts),50,60,3,0,0.05,"[0.017, 0.137]",7.92
+Level 7 - Mixed MCTS / AlphaGo (50 rollouts),50,60,27,0,0.45,"[0.331, 0.575]",34.68
+Level 4 - MCTS (150 rollouts),150,60,9,2,0.1667,"[0.093, 0.280]",19.88
+Level 7 - Mixed MCTS / AlphaGo (150 rollouts),150,60,21,0,0.35,"[0.242, 0.476]",81.64
+Level 4 - MCTS (300 rollouts),300,60,6,2,0.1167,"[0.058, 0.222]",37.4
+Level 7 - Mixed MCTS / AlphaGo (300 rollouts),300,60,23,1,0.3917,"[0.278, 0.518]",127.34
+Level 4 - MCTS (600 rollouts),600,60,10,2,0.1833,"[0.106, 0.299]",70.99
+Level 7 - Mixed MCTS / AlphaGo (600 rollouts),600,60,22,0,0.3667,"[0.256, 0.493]",211.1

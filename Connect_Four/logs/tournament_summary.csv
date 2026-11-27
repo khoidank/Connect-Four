@@ -1,0 +1,43 @@
+Agent,Opponent,Games,Wins,Draws,Losses,Score,Wilson_95_CI,Avg_Latency_ms,P95_Latency_ms,Avg_Nodes_or_Rollouts,Wins_As_Red,Wins_As_Yellow
+Level 1 - Random,Level 2 - Heuristic,100,2,0,98,0.02,"[0.005, 0.070]",0.02,0.01,1.0,1,1
+Level 2 - Heuristic,Level 1 - Random,100,98,0,2,0.98,"[0.930, 0.995]",1.1,1.67,1.0,49,49
+Level 1 - Random,Level 3 - AlphaBeta (d=4),100,0,0,100,0.0,"[0.000, 0.037]",0.01,0.01,1.0,0,0
+Level 3 - AlphaBeta (d=4),Level 1 - Random,100,100,0,0,1.0,"[0.963, 1.000]",83.53,177.05,302.0,50,50
+Level 1 - Random,Level 4 - MCTS (400 rollouts),100,44,8,48,0.48,"[0.385, 0.577]",0.0,0.01,1.0,21,23
+Level 4 - MCTS (400 rollouts),Level 1 - Random,100,48,8,44,0.52,"[0.423, 0.615]",39.39,93.29,394.7,24,24
+Level 1 - Random,Level 5 - Policy NN (SL),100,3,0,97,0.03,"[0.010, 0.085]",0.01,0.01,1.0,2,1
+Level 5 - Policy NN (SL),Level 1 - Random,100,97,0,3,0.97,"[0.915, 0.990]",2.74,1.8,1.0,49,48
+Level 1 - Random,Level 6 - Self-Play RL,100,5,0,95,0.05,"[0.021, 0.112]",0.01,0.01,1.0,4,1
+Level 6 - Self-Play RL,Level 1 - Random,100,95,0,5,0.95,"[0.888, 0.979]",1.17,1.68,1.0,49,46
+Level 1 - Random,Level 7 - Mixed MCTS / AlphaGo (300 rollouts),100,6,1,93,0.065,"[0.031, 0.131]",0.0,0.01,1.0,4,2
+Level 7 - Mixed MCTS / AlphaGo (300 rollouts),Level 1 - Random,100,93,1,6,0.935,"[0.869, 0.969]",165.1,370.22,300.0,47,46
+Level 2 - Heuristic,Level 3 - AlphaBeta (d=4),100,0,0,100,0.0,"[0.000, 0.037]",1.1,1.56,1.0,0,0
+Level 3 - AlphaBeta (d=4),Level 2 - Heuristic,100,100,0,0,1.0,"[0.963, 1.000]",79.69,179.21,283.5,50,50
+Level 2 - Heuristic,Level 4 - MCTS (400 rollouts),100,88,1,11,0.885,"[0.808, 0.934]",0.8,1.54,1.0,44,44
+Level 4 - MCTS (400 rollouts),Level 2 - Heuristic,100,11,1,88,0.115,"[0.066, 0.192]",50.39,92.91,396.2,5,6
+Level 2 - Heuristic,Level 5 - Policy NN (SL),100,0,0,100,0.0,"[0.000, 0.037]",0.86,1.51,1.0,0,0
+Level 5 - Policy NN (SL),Level 2 - Heuristic,100,100,0,0,1.0,"[0.963, 1.000]",0.8,1.09,1.0,50,50
+Level 2 - Heuristic,Level 6 - Self-Play RL,100,50,0,50,0.5,"[0.404, 0.596]",1.03,1.51,1.0,50,0
+Level 6 - Self-Play RL,Level 2 - Heuristic,100,50,0,50,0.5,"[0.404, 0.596]",0.75,0.97,1.0,50,0
+Level 2 - Heuristic,Level 7 - Mixed MCTS / AlphaGo (300 rollouts),100,57,1,42,0.575,"[0.477, 0.667]",0.83,1.55,1.0,30,27
+Level 7 - Mixed MCTS / AlphaGo (300 rollouts),Level 2 - Heuristic,100,42,1,57,0.425,"[0.333, 0.523]",145.46,338.44,300.0,22,20
+Level 3 - AlphaBeta (d=4),Level 4 - MCTS (400 rollouts),100,88,0,12,0.88,"[0.802, 0.930]",81.43,185.28,290.6,41,47
+Level 4 - MCTS (400 rollouts),Level 3 - AlphaBeta (d=4),100,12,0,88,0.12,"[0.070, 0.198]",58.25,96.44,396.8,3,9
+Level 3 - AlphaBeta (d=4),Level 5 - Policy NN (SL),100,100,0,0,1.0,"[0.963, 1.000]",109.83,257.12,387.3,50,50
+Level 5 - Policy NN (SL),Level 3 - AlphaBeta (d=4),100,0,0,100,0.0,"[0.000, 0.037]",1.36,1.78,1.0,0,0
+Level 3 - AlphaBeta (d=4),Level 6 - Self-Play RL,100,100,0,0,1.0,"[0.963, 1.000]",99.71,210.48,357.2,50,50
+Level 6 - Self-Play RL,Level 3 - AlphaBeta (d=4),100,0,0,100,0.0,"[0.000, 0.037]",2.31,2.37,1.0,0,0
+Level 3 - AlphaBeta (d=4),Level 7 - Mixed MCTS / AlphaGo (300 rollouts),100,73,0,27,0.73,"[0.636, 0.807]",91.49,211.64,329.1,50,23
+Level 7 - Mixed MCTS / AlphaGo (300 rollouts),Level 3 - AlphaBeta (d=4),100,27,0,73,0.27,"[0.193, 0.364]",159.73,347.23,300.0,27,0
+Level 4 - MCTS (400 rollouts),Level 5 - Policy NN (SL),100,14,3,83,0.155,"[0.097, 0.238]",53.02,93.49,395.6,9,5
+Level 5 - Policy NN (SL),Level 4 - MCTS (400 rollouts),100,83,3,14,0.845,"[0.761, 0.903]",1.55,1.47,1.0,44,39
+Level 4 - MCTS (400 rollouts),Level 6 - Self-Play RL,100,11,7,82,0.145,"[0.089, 0.227]",54.15,93.28,395.8,7,4
+Level 6 - Self-Play RL,Level 4 - MCTS (400 rollouts),100,82,7,11,0.855,"[0.773, 0.911]",1.45,1.44,1.0,45,37
+Level 4 - MCTS (400 rollouts),Level 7 - Mixed MCTS / AlphaGo (300 rollouts),100,16,9,75,0.205,"[0.138, 0.294]",52.49,95.76,390.5,8,8
+Level 7 - Mixed MCTS / AlphaGo (300 rollouts),Level 4 - MCTS (400 rollouts),100,75,9,16,0.795,"[0.706, 0.863]",132.04,320.88,300.0,39,36
+Level 5 - Policy NN (SL),Level 6 - Self-Play RL,100,0,0,100,0.0,"[0.000, 0.037]",0.99,1.33,1.0,0,0
+Level 6 - Self-Play RL,Level 5 - Policy NN (SL),100,100,0,0,1.0,"[0.963, 1.000]",0.93,1.29,1.0,50,50
+Level 5 - Policy NN (SL),Level 7 - Mixed MCTS / AlphaGo (300 rollouts),100,7,0,93,0.07,"[0.034, 0.138]",1.11,1.57,1.0,1,6
+Level 7 - Mixed MCTS / AlphaGo (300 rollouts),Level 5 - Policy NN (SL),100,93,0,7,0.93,"[0.863, 0.966]",165.49,400.44,300.0,44,49
+Level 6 - Self-Play RL,Level 7 - Mixed MCTS / AlphaGo (300 rollouts),100,0,0,100,0.0,"[0.000, 0.037]",0.98,1.41,1.0,0,0
+Level 7 - Mixed MCTS / AlphaGo (300 rollouts),Level 6 - Self-Play RL,100,100,0,0,1.0,"[0.963, 1.000]",121.26,277.66,300.0,50,50
