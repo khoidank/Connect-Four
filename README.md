@@ -6,9 +6,9 @@
 
 # Giảng viên hướng dẫn: Thầy Đỗ Như Tài
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Pytest](https://img.shields.io/badge/Tests-Pytest-green.svg)](https://docs.pytest.org/)
-[![Pygame](https://img.shields.io/badge/UI-Pygame%20%7C%20CLI-orange.svg)](https://www.pygame.org/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)]
+[![Pytest](https://img.shields.io/badge/Tests-Pytest-green.svg)]
+[![Pygame](https://img.shields.io/badge/UI-Pygame%20%7C%20CLI-orange.svg)]
 
 Đồ án học phần **Trí tuệ Nhân tạo Nâng cao**: Xây dựng môi trường trò chơi chuẩn hóa và hệ thống các tác tử AI đa cấp độ cho trò chơi đối kháng tổng bằng không **Connect Four ($7 \times 6$)**, trải dài từ thuật toán tìm kiếm truyền thống đến Học sâu (Supervised Learning), Học tăng cường tự chơi (Self-Play RL) và Tìm kiếm cây kết hợp Mạng nơ-ron (AlphaGo-inspired).
 
